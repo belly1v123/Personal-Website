@@ -442,6 +442,10 @@ h3 {
         display: block;
     }
 
+    .holder-blue .fuchey-preview {
+        object-fit: contain;
+    }
+
     .holder-blue p {
         margin-top: 15px;
         font-weight: 600;
