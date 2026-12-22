@@ -102,19 +102,21 @@ document.addEventListener('DOMContentLoaded', function () {
   }
 });
 
-function filterProjects(category) {
-  const cards = document.querySelectorAll('.project-grid .holder-blue');
-  cards.forEach(card => {
-    if (category === 'all' || card.dataset.category === category) {
-      card.style.display = '';
-    } else {
-      card.style.display = 'none';
-    }
-  });
+document.addEventListener('DOMContentLoaded', function () {
+  const filters = document.querySelectorAll('#projects .tab-btn');
+  const cards = document.querySelectorAll('#projects .project-grid [data-category]');
 
-  // Update active tab styling
-  document.querySelectorAll('.tab-btn').forEach(btn => btn.classList.remove('active'));
-  document.querySelector(`.tab-btn[onclick*="${category}"]`).classList.add('active');
-}
+  filters.forEach(button => {
+    button.addEventListener('click', () => {
+      const category = button.dataset.filter;
+      cards.forEach(card => {
+        card.hidden = category !== 'all' && card.dataset.category !== category;
+      });
+      filters.forEach(filter => {
+        filter.setAttribute('aria-pressed', String(filter === button));
+      });
+    });
+  });
+});
 
 

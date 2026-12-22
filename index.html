@@ -156,11 +156,11 @@ THERE IS NOT EASTER EGG IN THIS WEBSITE. I JUST WANTED TO USE THIS ASCII ART.
                 <small>My Work</small>
                 Projects
             </h2>
-            <div class="project-tabs">
-                <button onclick="filterProjects('all')" class="tab-btn active">All</button>
-                <button onclick="filterProjects('arduino')" class="tab-btn">Arduino</button>
-                <button onclick="filterProjects('esp32')" class="tab-btn">ESP-32</button>
-                <button onclick="filterProjects('js')" class="tab-btn">JavaScript</button>
+            <div class="project-tabs" role="group" aria-label="Filter projects">
+                <button type="button" class="tab-btn" data-filter="all" aria-pressed="true">All</button>
+                <button type="button" class="tab-btn" data-filter="arduino" aria-pressed="false">Arduino</button>
+                <button type="button" class="tab-btn" data-filter="esp32" aria-pressed="false">ESP-32</button>
+                <button type="button" class="tab-btn" data-filter="js" aria-pressed="false">JavaScript</button>
             </div>
             <div class="project-grid">
 
@@ -187,23 +187,31 @@ THERE IS NOT EASTER EGG IN THIS WEBSITE. I JUST WANTED TO USE THIS ASCII ART.
                 </div>
 
                 <div class="holder-blue" data-category="esp32">
-                    <!-- ESP-32 Project 1.1 -->
+                    <!-- ESP32 Firebase Realtime Monitoring and Control -->
                     <iframe width="560" height="350" src="https://pk-esp32-rtdb.web.app/" frameborder="0"
                         marginwidth="0" marginheight="0" scrolling="no"></iframe>
 
                     <a href="https://pk-esp32-rtdb.web.app/" target="_blank" rel="noopener">
-                        <p>ESP-32 Project 1.1</p>
+                        <p>ESP32 Firebase Realtime Monitoring and Control</p>
                     </a>
+                    <p>
+                        <a href="https://pk-esp32-rtdb.web.app/" target="_blank" rel="noopener">Live site</a>
+                        ·
+                        <a href="https://github.com/belly1v123/esp_firebase" target="_blank" rel="noopener">GitHub</a>
+                    </p>
                 </div>
 
                 <div class="holder-blue" data-category="esp32">
-                    <!-- ESP-32 Weather Monitoring System -->
+                    <!-- Indoor Climate Monitoring System -->
                     <a href="https://github.com/belly1v123/IndoorClimateMonitoring_ESP32" target="_blank"
                         rel="noopener">
-                        <img src="./assets/weatherMonitoringDevice.png" alt="ESP-32 Weather Monitoring System"
+                        <img src="./assets/weatherMonitoringDevice.png" alt="Indoor Climate Monitoring System device"
                             width="560" height="350" />
-                        <p>ESP-32 Project 1.2 Weather Monitoring System</p>
+                        <p>Indoor Climate Monitoring System</p>
                     </a>
+                    <p>
+                        <a href="https://github.com/belly1v123/IndoorClimateMonitoring_ESP32" target="_blank" rel="noopener">GitHub</a>
+                    </p>
                 </div>
                 <div class="holder-blue" data-category="js">
                     <!-- JavaScript Project -->
@@ -213,6 +221,11 @@ THERE IS NOT EASTER EGG IN THIS WEBSITE. I JUST WANTED TO USE THIS ASCII ART.
                     <a href="https://belly1v123.github.io/js_to_do_list/" target="_blank" rel="noopener">
                         <p>JavaScript Project</p>
                     </a>
+                    <p>
+                        <a href="https://belly1v123.github.io/js_to_do_list/" target="_blank" rel="noopener">Live site</a>
+                        ·
+                        <a href="https://github.com/belly1v123/js_to_do_list" target="_blank" rel="noopener">GitHub</a>
+                    </p>
                 </div>
 
                 <div class="holder-blue" data-category="js">
@@ -223,6 +236,11 @@ THERE IS NOT EASTER EGG IN THIS WEBSITE. I JUST WANTED TO USE THIS ASCII ART.
                     <a href="https://bookstore-pk.netlify.app" target="_blank" rel="noopener">
                         <p>Bookstore Project</p>
                     </a>
+                    <p>
+                        <a href="https://bookstore-pk.netlify.app" target="_blank" rel="noopener">Live site</a>
+                        ·
+                        <a href="https://github.com/belly1v123/grantha_bookstore" target="_blank" rel="noopener">GitHub</a>
+                    </p>
                 </div>
 
                 <div class="holder-blue" data-category="js">
@@ -233,6 +251,11 @@ THERE IS NOT EASTER EGG IN THIS WEBSITE. I JUST WANTED TO USE THIS ASCII ART.
                     <a href="https://judicialportal.netlify.app/" target="_blank" rel="noopener">
                         <p>Judicial Portal Project</p>
                     </a>
+                    <p>
+                        <a href="https://judicialportal.netlify.app/" target="_blank" rel="noopener">Live site</a>
+                        ·
+                        <a href="https://github.com/belly1v123/judicial_portal" target="_blank" rel="noopener">GitHub</a>
+                    </p>
                 </div>
 
             </div>

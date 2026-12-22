@@ -425,6 +425,10 @@ h3 {
         transform: translateY(-5px);
     }
 
+    .holder-blue[hidden] {
+        display: none;
+    }
+
     .holder-blue iframe {
         width: 100%;
         height: 250px;
@@ -497,10 +501,9 @@ h3 {
 
 .tab-btn:hover {
     background: var(--blue-400);
-    color: #fff;
 }
 
-.tab-btn.active {
+.tab-btn[aria-pressed="true"] {
     background: var(--blue-800);
     color: #fff;
 }
